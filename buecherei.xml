@@ -1,0 +1,26 @@
+<buecherei>
+  <buch id="1" edition="Paperback">
+    <vorname>Anette</vorname>
+    <nachname>Von Droste-Hülshoff</nachname>
+    <titel>Die Judenbuche</titel>
+    <herausgeber>C. Bange Verlag</herausgeber>
+    <isbn>3-8044-3017-1</isbn>
+    <seiten>43</seiten>
+  </buch>
+  <buch id="2" edition="Paperback">
+    <vorname>Kurt</vorname>
+    <nachname>Rothmann</nachname>
+    <titel>Kleine Geschichte der deutschen Literatur</titel>
+    <herausgeber>Reclam</herausgeber>
+    <isbn>3-15-009906-4</isbn>
+    <seiten>410</seiten>
+  </buch>
+  <buch id="3" edition="Hardcover">
+    <vorname>Johann Wolfgang</vorname>
+    <nachname>Von Goethe</nachname>
+    <titel>Wilhelm Meisters Lehrjahre</titel>
+    <herausgeber>Könemann</herausgeber>
+    <isbn>3-89508-665-7</isbn>
+    <seiten>646</seiten>
+  </buch>
+</buecherei>

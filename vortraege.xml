@@ -1,0 +1,10 @@
+<vortraege>
+  <vortrag id="1">
+    <titel>Einführung in XML</titel>
+    <sprecher>Daniel Grote</sprecher>
+  </vortrag>
+  <vortrag id="2" datum="2023-XX-XX">
+    <titel>DTD und XSD</titel>
+    <sprecher>Henning Häusler</sprecher>
+  </vortrag>
+</vortraege>

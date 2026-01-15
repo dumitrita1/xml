@@ -1,0 +1,19 @@
+<terminkalender besitzer="Eigentümer">
+  <termine name="Meine Termine">
+    <termin>
+      <datum>25.05.2023</datum>
+      <bezeichnung>Date mit Daniela</bezeichnung>
+      <uhrzeit>20:00 Uhr</uhrzeit>
+    </termin>
+    <termin>
+      <datum>27.05.2023</datum>
+      <bezeichnung>Mutter zur Dialyse fahren</bezeichnung>
+      <uhrzeit>15:30 Uhr</uhrzeit>
+    </termin>
+    <termin beruflich="ja">
+      <datum>28.05.2023</datum>
+      <bezeichnung>Abteilungsmeeting</bezeichnung>
+      <uhrzeit>10:00 Uhr</uhrzeit>
+    </termin>
+  </termine>
+</terminkalender>
